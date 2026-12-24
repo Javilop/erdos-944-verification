@@ -1,0 +1,38 @@
+{
+  "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "fc_commit": "5f2098d5aa4410777edbbc2d49b5b8671eec7835",
+  "controls": 13,
+  "number": 944,
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit": "1c0bc1e398939d7f6bb512efbb0c844a60a33041",
+  "order": [
+    "Erdos944/Defs",
+    "Erdos944/Ws42Common",
+    "Erdos944/Ws42K4Graph",
+    "Erdos944/Ws42K4Arith",
+    "Erdos944/Ws42KGe5",
+    "Solution"
+  ],
+  "fc_digest": "75e4b64ab659a830e2313f0d539b6279ed2aba2c804c6ea5ce7acab85f3886f3",
+  "reports": [
+    "WS42Common.isErdos944Prop_of_punctured_and_badEdges",
+    "WS42Common.isErdos944Prop_ulift",
+    "WS42K4Graph.puncturedColor_valid",
+    "WS42K4Graph.badEdges_gt_r",
+    "WS42K4Graph.erdos944_k4_of_cyclicData",
+    "WS42K4Arith.exists_cyclicData",
+    "WS42KGe5.circGraph_punctured_colorable",
+    "WS42KGe5.badEdges_gt_r",
+    "WS42KGe5.erdos944_k_ge_5",
+    "Erdos944.erdos_944",
+    "Review944.catalogue",
+    "Review944.deletion",
+    "Review944.four",
+    "Review944.higher",
+    "Review944.cyclic",
+    "Review944.finite_stability",
+    "Review944.dirac"
+  ],
+  "colors_digest": "8359fad57eb96580a08bb35bf4fe83526b5d49bda8db727a067be5ee18055e28"
+}
